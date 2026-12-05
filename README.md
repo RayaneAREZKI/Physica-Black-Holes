@@ -78,6 +78,17 @@ python tests/validate_physics.py
 - **Lensed starfield** background for escaping photons
 - **Reinhard tonemapping** + sRGB encoding for high-dynamic-range output
 
+## Screenshots
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RayaneAREZKI/Physica-Black-Holes/main/physica/output/black_hole_2.png" width="48%" alt="Medium view: accretion disk and shadow"/>
+  <img src="https://raw.githubusercontent.com/RayaneAREZKI/Physica-Black-Holes/main/physica/output/black_hole_3.png" width="48%" alt="Close-up view: shadow and photon ring"/>
+</p>
+
+<p align="center">
+  <em>Left: medium view showing the accretion disk and black hole shadow. Right: close-up view of the shadow and photon ring.</em>
+</p>
+
 ## Limitations (intentional)
 
 - **Schwarzschild only**: non-rotating black holes. The Kerr metric is defined in `physica-engine/src/spacetime.rs` but null-geodesic integration for Kerr is not yet wired into the renderer.
@@ -94,6 +105,6 @@ python tests/validate_physics.py
 
 MIT License. See `LICENSE`.
 
-## Citation
+## References
 
-If you use this project, please cite the underlying physics references listed in `doc/RECHERCHE.md` (Einstein field equations, Schwarzschild 1916, Kerr 1963, Novikov–Thorne 1973, Bardeen et al. 1972/1973).
+Underlying physics references are listed in `doc/RECHERCHE.md`: Einstein field equations (1915), Schwarzschild solution (1916), Kerr solution (1963), Novikov–Thorne disk model (1973), Bardeen et al. (1972/1973).
