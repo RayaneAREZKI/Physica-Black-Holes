@@ -1,0 +1,12 @@
+[package]
+name = "physica"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+physica-engine = { path = "../physica-engine" }
+image = "0.25"
+rayon = "1.8"
+
+[profile.release]
+opt-level = 3

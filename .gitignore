@@ -1,0 +1,12 @@
+target/
+**/*.rs.bak
+physica/output/*.png
+physica/render_test.log
+.idea/
+.vscode/
+*.swp
+DOCUMENTATION_FR.md
+render_log.txt
+*.png
+__pycache__/
+*.pyc
